@@ -26,7 +26,7 @@
 
 ## Pixels
 
-<img src="https://github.com/Meshredded/robusta/blob/vs-tasks-swing-terminal/docs/img/drawer-axes.png?raw=true" alt="drawer-axes" width="400"/>
+<img src="https://github.com/Meshredded/robusta/blob/vs-tasks-swing-terminal/img/drawer-axes.png?raw=true" alt="drawer-axes" width="400"/>
 
 | Return Type | Function |
 | ------| -----------|
