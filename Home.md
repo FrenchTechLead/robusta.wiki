@@ -25,7 +25,8 @@
 |`boolean`|`equal(String s1, String s2)`<br> Returns `true` if the value of `s1` is exactly the same as `s2`, returns `false` if not.|
 
 ## Pixels
-<img src="img/drawer-axes.png" alt="upec" width="400"/>
+
+<img src="https://github.com/Meshredded/robusta/blob/vs-tasks-swing-terminal/docs/img/drawer-axes.png?raw=true" alt="drawer-axes" width="400"/>
 
 | Return Type | Function |
 | ------| -----------|
